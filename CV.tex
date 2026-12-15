@@ -1,12 +1,24 @@
 \documentclass{article}
-\usepackage[margin=.85in]{geometry}
-\usepackage{hyperref}
+\setlength{\oddsidemargin}{-0.15in}
+\setlength{\evensidemargin}{-0.15in}
+\setlength{\topmargin}{-0.15in}
+\setlength{\textwidth}{6.8in}   
+\setlength{\textheight}{9.3in}  
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{0pt}
+\makeatletter
+\renewcommand{\ps@plain}{\renewcommand{\@oddfoot}{\today \hfill  Page \thepage}\renewcommand{\@evenfoot}{\@oddfoot}}
+\makeatother
+\pagestyle{plain}
 \begin{document}
-{\large\noindent Takuya Ura}\hfill  Last Updated: \today \\
-\\
-Email: \href{mailto:takura@ucdavis.edu}{takura@ucdavis.edu} \hfill Website: \href{https://uratakuya.github.io}{https://uratakuya.github.io}\\
+\section*{Takuya Ura}
+\begin{flushright}
+\begin{tabular}{lr}
+Email: & {takura@ucdavis.edu} \\ Website:& {https://uratakuya.github.io}
+\end{tabular}
+\end{flushright}
 
-\bigskip\noindent Education and Employment 
+\subsection*{Education and Employment} 
 \begin{itemize}
 \item[] University of California, Davis
 \begin{itemize}
@@ -27,26 +39,26 @@ Email: \href{mailto:takura@ucdavis.edu}{takura@ucdavis.edu} \hfill Website: \hre
 \end{itemize}
 \end{itemize}
 
-\bigskip\noindent Published and Forthcoming Papers
+\subsection*{Published and Forthcoming Papers}
 \begin{itemize}
-\item[] ``\href{https://doi.org/10.1017/S0266466625100157}{Slow Movers in Panel Data,}''  with Yuya Sasaki, \textit{Econometric Theory}, 42 (5), 1151-1193, October 2026.
-\item[] ``\href{https://doi.org/10.1017/S0266466624000227}{Welfare Analysis via Marginal Treatment Effects,}''  with Yuya Sasaki,  \textit{Econometric Theory}, 41 (6), 1392-1415, December 2025.  
-\item[] ``\href{https://doi.org/10.3982/QE2059}{Testing Homogeneity in Dynamic Discrete Games in Finite Samples,}''  with Federico A. Bugni and Jackson Bunting, \textit{Quantitative Economics}, 116 (4), 1267-1320, November 2025
-\item[] ``\href{https://doi.org/10.1093/restud/rdaf001}{Finite Sample Inference for the Maximum Score Estimand,}''  with Adam M. Rosen, \textit{Review of Economic Studies}, 92 (6), 4117–4151, November 2025
-\item[] ``\href{https://doi.org/10.1016/j.jeconom.2025.106004}{Faster estimation of dynamic discrete choice models using index invertibility,}''  with Jackson Bunting, \textit{Journal of Econometrics}, 250, 106004, July 2025
-\item[] ``\href{https://doi.org/10.1016/j.jeconom.2022.07.007}{Identification and Inference of Network Formation Games with Misclassified Links,}''  with Luis E. Candelaria,  \textit{Journal of Econometrics}, 235 (2), 862-891, August 2023 
-\item[] ``\href{https://doi.org/10.1016/j.jeconom.2021.03.015}{Estimation and Inference for Policy Relevant Treatment Effects,}'' with Yuya Sasaki, \textit{Journal of Econometrics}, 234 (2), 394-450, June 2023 
-\item[] ``\href{https://doi.org/10.3982/QE1896}{Unconditional Quantile Regression with High-Dimensional Data,}'' with Yuya Sasaki and Yichong Zhang, \textit{Quantitative Economics}, 13 (3), 955-978, July 2022
-\item[] ``\href{https://doi.org/10.1177/1536867X221106402}{Average Treatment Effect Estimates Robust to the `Limited Overlap’ Problem: robustate,}''  with Yuya Sasaki,  \textit{Stata Journal}, 22 (2), 344–354, June 2022
-\item[] ``\href{https://doi.org/10.1017/S0266466621000025}{Estimation and Inference for Moments of Ratios with Robustness against Large Trimming Bias,}''  with Yuya Sasaki,   \textit{Econometric Theory}, 38 (1), 66–112, February 2022
-\item[] ``\href{https://doi.org/10.1017/S026646662000002X}{Instrumental Variable Quantile Regression with Misclassification,}'' \textit{Econometric Theory}, 37 (1), 169-204, February 2021 
-\item[] ``\href{https://doi.org/10.3982/QE1643}{Robust Inference in Deconvolution,}''  with Kengo Kato and Yuya Sasaki, \textit{Quantitative Economics}, 12 (1), 109-142, January 2021  
-\item[] ``\href{https://doi.org/10.1016/j.jeconom.2019.06.004}{Non-separable Models with High-dimensional Data,}'' with Liangjun Su and Yichong Zhang, \textit{Journal of Econometrics}, 212 (2), 646-677, October 2019 
-\item[] ``\href{https://doi.org/10.3982/QE917}{Inference in Dynamic Discrete Choice Problems under Local Misspecification,}'' with Federico A. Bugni, \textit{Quantitative Economics}, 10 (1), 67-103, January 2019
-\item[] ``\href{https://doi.org/10.3982/QE886}{Heterogeneous Treatment Effects with Mismeasured Endogenous Treatment,}'' \textit{Quantitative Economics}, 9 (3), 1335-1370, November 2018
+\item[] ``{Slow Movers in Panel Data,}''  with Yuya Sasaki, \textit{Econometric Theory}, 42 (5), 1151-1193, October 2026.
+\item[] ``{Welfare Analysis via Marginal Treatment Effects,}''  with Yuya Sasaki,  \textit{Econometric Theory}, 41 (6), 1392-1415, December 2025.  
+\item[] ``{Testing Homogeneity in Dynamic Discrete Games in Finite Samples,}''  with Federico A. Bugni and Jackson Bunting, \textit{Quantitative Economics}, 116 (4), 1267-1320, November 2025
+\item[] ``{Finite Sample Inference for the Maximum Score Estimand,}''  with Adam M. Rosen, \textit{Review of Economic Studies}, 92 (6), 4117–4151, November 2025
+\item[] ``{Faster estimation of dynamic discrete choice models using index invertibility,}''  with Jackson Bunting, \textit{Journal of Econometrics}, 250, 106004, July 2025
+\item[] ``{Identification and Inference of Network Formation Games with Misclassified Links,}''  with Luis E. Candelaria,  \textit{Journal of Econometrics}, 235 (2), 862-891, August 2023 
+\item[] ``{Estimation and Inference for Policy Relevant Treatment Effects,}'' with Yuya Sasaki, \textit{Journal of Econometrics}, 234 (2), 394-450, June 2023 
+\item[] ``{Unconditional Quantile Regression with High-Dimensional Data,}'' with Yuya Sasaki and Yichong Zhang, \textit{Quantitative Economics}, 13 (3), 955-978, July 2022
+\item[] ``{Average Treatment Effect Estimates Robust to the `Limited Overlap’ Problem: robustate,}''  with Yuya Sasaki,  \textit{Stata Journal}, 22 (2), 344–354, June 2022
+\item[] ``{Estimation and Inference for Moments of Ratios with Robustness against Large Trimming Bias,}''  with Yuya Sasaki,   \textit{Econometric Theory}, 38 (1), 66–112, February 2022
+\item[] ``{Instrumental Variable Quantile Regression with Misclassification,}'' \textit{Econometric Theory}, 37 (1), 169-204, February 2021 
+\item[] ``{Robust Inference in Deconvolution,}''  with Kengo Kato and Yuya Sasaki, \textit{Quantitative Economics}, 12 (1), 109-142, January 2021  
+\item[] ``{Non-separable Models with High-dimensional Data,}'' with Liangjun Su and Yichong Zhang, \textit{Journal of Econometrics}, 212 (2), 646-677, October 2019 
+\item[] ``{Inference in Dynamic Discrete Choice Problems under Local Misspecification,}'' with Federico A. Bugni, \textit{Quantitative Economics}, 10 (1), 67-103, January 2019
+\item[] ``{Heterogeneous Treatment Effects with Mismeasured Endogenous Treatment,}'' \textit{Quantitative Economics}, 9 (3), 1335-1370, November 2018
 \end{itemize}
 
-%\bigskip\noindent Teaching Experience 
+%\subsection*{Teaching Experience} 
 %\begin{itemize}
 %\item[] University of California, Davis
 %\begin{itemize}
@@ -66,7 +78,7 @@ Email: \href{mailto:takura@ucdavis.edu}{takura@ucdavis.edu} \hfill Website: \hre
 %\end{itemize}
 %\end{itemize}
  
-\bigskip\noindent Conference and Seminar Presentations
+\subsection*{Conference and Seminar Presentations}
 \begin{itemize}
 \item[] 
 2027: 
@@ -101,7 +113,7 @@ Triangle Econometrics Conference,
 Triangle Econometrics Conference
 \end{itemize}
 
-\bigskip\noindent Professional Service 
+\subsection*{Professional Service} 
 \begin{itemize}
 \item[] Associate Editor: Econometric Reviews (August 2024 --)
 \item[] Organizer: 
@@ -136,7 +148,7 @@ Child and Family Care Administrative Advisory (Fall 2026-Spring 2027)
 %\item[] Ph.D. Thesis Committee: Dakyung Seong (2020, University of Sydney), Geyi Zheng (2023, Amazon), Yuan Tuo (2026, Temple University, Japan Campus, as a committee chair)  
 %\item[] Qualifying Exam Committee: Han He, Cassandra Merritt, Yuan Tuo, Natalia Orlova, Yan-Yu Chen, Jessica Lyu, Francisco Pizzi
 \end{itemize}
-\bigskip\noindent Honors, Grants, \& Fellowships 
+\subsection*{Honors, Grants, \& Fellowships}
 \begin{itemize}
 \item[] UC Davis: A. Colin Cameron Associate Professor Research Award (2025), Thomas Mayer Distinguished Teaching Award (2021), Small Grant in Aid of Research (multiple times), Travel Grant (multiple times)
 \item[] Duke:  Graduate School Summer Research Fellowship (2014), Department Graduate Fellowship (2011)
